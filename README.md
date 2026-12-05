@@ -1,6 +1,6 @@
 # Mohsen Jamal
 
-Product designer, six years in B2B and data-heavy products: dashboards, tables, and the workflows people use every day at work. I design them and then ship them, installers and update flows included.
+Product Engineer, six years in B2B and data-heavy products: dashboards, tables, and the workflows people use every day at work. I design them and then ship them, installers and update flows included.
 
 [FontCraft](https://mohseenjamall.github.io/FontCraft) · [LinkedIn](https://www.linkedin.com/in/mohseenjamall/) · [Email](mailto:xmohsen50@gmail.com)
 
