@@ -18,7 +18,9 @@ I designed it, made the product calls, tested every release and wrote the docume
 
 ### Shasha, a media player in Rust
 
-Still in active development. A fast, clean video and music player for the three desktop platforms: hardware decoding, frame stepping, A-B repeat, resume where you left off. Builds for Windows, macOS and Linux are already on the releases page.
+![Shasha, playing a video](https://mohseenjamall.github.io/shasha-player/_astro/playing.DXtrQ-zu_Z13qaNQ.webp)
+
+I made it. Still in active development. A fast, clean video and music player for the three desktop platforms: hardware decoding, frame stepping, A-B repeat, resume where you left off. Builds for Windows, macOS and Linux are already on the releases page.
 
 [Repository](https://github.com/mohseenjamall/shasha-player) · [Website](https://mohseenjamall.github.io/shasha-player/)
 
